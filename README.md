@@ -12,6 +12,7 @@ A toy jeepney teaches plus and minus. Children get on to add and get off to subt
 - Three story trips of five stops each, with decorations and paint colours to win
 - "My numbers" mode for any sum up to 20
 - Type an answer before or after the children hop
+- A **How to play** (**Paano maglaro**) button inside the game, in both languages
 - No timers, streaks or lost points
 
 **[How to play in English](#how-to-play)** · **[Paano maglaro sa Tagalog](#paano-maglaro)**
