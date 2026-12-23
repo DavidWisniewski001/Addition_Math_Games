@@ -1,4 +1,4 @@
-**English** | [Tagalog](README.tl.md) | [Português](README.pt-BR.md)
+**English** | [Tagalog](README.tl.md) | [Português](README.pt-BR.md) | [Español](README.es.md)
 
 # Addition Math Games
 
@@ -10,7 +10,7 @@ Browser games that help children learn to add and subtract.
 
 A toy jeepney teaches plus and minus. Children get on to add and get off to subtract, and each part of the story sentence sits above its part of the sum. Made for children around age 7 who are strong with words.
 
-- English, Tagalog and Brazilian Portuguese, with a switch at the top
+- English, Tagalog, Brazilian Portuguese and Spanish, with a switch at the top
 - Three story trips of five stops each, with decorations and paint colours to win
 - "My numbers" mode for any sum up to 20
 - Type an answer before or after the children hop
@@ -23,7 +23,7 @@ A toy jeepney teaches plus and minus. Children get on to add and get off to subt
 
 1. Open [`hop-on-hop-off/index.html`](hop-on-hop-off/index.html) on GitHub and click the **Download raw file** button.
 2. Open the downloaded file in a current web browser, such as Chrome, Edge, Firefox or Safari. It works offline.
-3. Choose **English**, **Tagalog** or **Português** at the top of the page.
+3. Choose **English**, **Tagalog**, **Português** or **Español** at the top of the page.
 
 On an iPhone or iPad, a downloaded file may open only as a preview in which the buttons do not work. Use a computer or an Android device instead.
 

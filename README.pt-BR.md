@@ -1,4 +1,4 @@
-[English](README.md) | [Tagalog](README.tl.md) | **Português**
+[English](README.md) | [Tagalog](README.tl.md) | **Português** | [Español](README.es.md)
 
 # Jogos de Matemática
 
@@ -10,7 +10,7 @@ Jogos para o navegador que ajudam crianças a aprender a somar e subtrair.
 
 Um jeepney de brinquedo ensina mais e menos. As crianças sobem para somar e descem para subtrair, e cada parte da frase fica acima da sua parte da conta. Feito para crianças de cerca de 7 anos que têm facilidade com as palavras.
 
-- Português do Brasil, inglês e tagalo, com um seletor no alto da página
+- Português do Brasil, inglês, tagalo e espanhol, com um seletor no alto da página
 - Três viagens de cinco paradas cada, com enfeites e cores para ganhar
 - Modo "Meus números" para qualquer conta até 20
 - Dá para digitar a resposta antes ou depois dos pulos

@@ -1,4 +1,4 @@
-[English](README.md) | **Tagalog** | [Português](README.pt-BR.md)
+[English](README.md) | **Tagalog** | [Português](README.pt-BR.md) | [Español](README.es.md)
 
 # Mga Laro sa Matematika
 
@@ -10,7 +10,7 @@ Mga laro sa web browser na tumutulong sa mga bata na matutong magdagdag at magba
 
 Isang laruang dyip ang nagtuturo ng plus at minus. Sumasakay ang mga bata para magdagdag at bumababa para magbawas. Ang bawat bahagi ng pangungusap ay nasa itaas ng katapat nitong numero. Para ito sa mga batang mga 7 taong gulang na mahusay sa salita.
 
-- Tagalog, English at Portuguese ng Brazil, at mapipili ang wika sa itaas
+- Tagalog, English, Portuguese ng Brazil at Spanish, at mapipili ang wika sa itaas
 - Tatlong biyahe na may tig-limang hintuan, at may mga dekorasyon at kulay na mapapanalunan
 - "Numero ko" para sa anumang bilang hanggang 20
 - Puwedeng i-type ang sagot bago o pagkatapos gumalaw ang mga bata
@@ -23,7 +23,7 @@ Isang laruang dyip ang nagtuturo ng plus at minus. Sumasakay ang mga bata para m
 
 1. Buksan ang [`hop-on-hop-off/index.html`](hop-on-hop-off/index.html) dito sa GitHub at i-click ang **Download raw file**.
 2. Buksan ang na-download na file sa bagong bersyon ng web browser, gaya ng Chrome, Edge, Firefox o Safari. Gumagana ito kahit walang internet.
-3. Piliin ang **Tagalog**, **English** o **Português** sa itaas ng pahina.
+3. Piliin ang **Tagalog**, **English**, **Português** o **Español** sa itaas ng pahina.
 
 Sa iPhone o iPad, maaaring preview lang ang lumabas at hindi gumana ang mga button. Gumamit na lang ng computer o Android.
 
