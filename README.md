@@ -2,20 +2,20 @@
 
 Browser games that help children learn to add and subtract.
 
-## Hop on, hop off (Sakay, baba)
+## Hop on, hop off (Sakay, baba · Sobe e desce)
 
 ![A toy jeepney with children hopping on](hop-on-hop-off/preview.png)
 
 A toy jeepney teaches plus and minus. Children get on to add and get off to subtract, and each part of the story sentence sits above its part of the sum. Made for children around age 7 who are strong with words.
 
-- English and Tagalog, with a switch at the top
+- English, Tagalog and Brazilian Portuguese, with a switch at the top
 - Three story trips of five stops each, with decorations and paint colours to win
 - "My numbers" mode for any sum up to 20
 - Type an answer before or after the children hop
-- A **How to play** (**Paano maglaro**) button inside the game, in both languages
+- A **How to play** (**Paano maglaro**, **Como jogar**) button inside the game, in every language
 - No timers, streaks or lost points
 
-**[How to play in English](#how-to-play)** · **[Paano maglaro sa Tagalog](#paano-maglaro)**
+**[How to play in English](#how-to-play)** · **[Paano maglaro sa Tagalog](#paano-maglaro)** · **[Como jogar em português](#como-jogar)**
 
 ## How to play
 
@@ -23,7 +23,7 @@ A toy jeepney teaches plus and minus. Children get on to add and get off to subt
 
 1. Open [`hop-on-hop-off/index.html`](hop-on-hop-off/index.html) here on GitHub and click the **Download raw file** button.
 2. Open the downloaded file in a current web browser, such as Chrome, Edge, Firefox or Safari. It works offline.
-3. Choose **English** or **Tagalog** at the top of the page.
+3. Choose **English**, **Tagalog** or **Português** at the top of the page.
 
 On an iPhone or iPad, a downloaded file may open only as a preview in which the buttons do not work. Use a computer or an Android device instead.
 
@@ -62,7 +62,7 @@ On an iPhone or iPad, a downloaded file may open only as a preview in which the 
 
 1. Buksan ang [`hop-on-hop-off/index.html`](hop-on-hop-off/index.html) dito sa GitHub at i-click ang **Download raw file**.
 2. Buksan ang na-download na file sa bagong bersyon ng web browser, gaya ng Chrome, Edge, Firefox o Safari. Gumagana ito kahit walang internet.
-3. Piliin ang **Tagalog** o **English** sa itaas ng pahina.
+3. Piliin ang **Tagalog**, **English** o **Português** sa itaas ng pahina.
 
 Sa iPhone o iPad, maaaring preview lang ang lumabas at hindi gumana ang mga button. Gumamit na lang ng computer o Android.
 
@@ -94,6 +94,45 @@ Sa iPhone o iPad, maaaring preview lang ang lumabas at hindi gumana ang mga butt
 - Sapat na ang isang biyahe sa isang araw.
 - Babasahin lang ng **Boses** ang mga pangungusap kung may boses ang device para sa wikang iyon. Maraming device ang walang boses na Tagalog, kaya magbasa nang sabay.
 - Sa browser lang ng device na iyon nase-save ang mga premyo at ang narating sa biyahe.
+
+## Como jogar
+
+### Abra o jogo
+
+1. Abra [`hop-on-hop-off/index.html`](hop-on-hop-off/index.html) aqui no GitHub e clique em **Download raw file**.
+2. Abra o arquivo baixado em um navegador atual, como Chrome, Edge, Firefox ou Safari. Ele funciona sem internet.
+3. Escolha **Português** no alto da página.
+
+No iPhone ou iPad, o arquivo pode abrir só como uma prévia em que os botões não funcionam. Use um computador ou um aparelho Android.
+
+### Faça uma viagem
+
+1. Aperte **Viagem** e escolha **Vovó**, **Praia** ou **Festa**.
+2. Leia em voz alta a frase no alto da página. O número embaixo de cada parte diz a mesma coisa que as palavras.
+3. Aperte **Já!** e veja as crianças subirem ou descerem. Para mover uma de cada vez, toque na figura.
+4. Digite a resposta e aperte **Conferir**, ou toque em uma das três respostas. Também dá para dar um palpite antes de alguém pular.
+5. Se ainda não acertou, contem as crianças juntos e tente de novo. Nada se perde.
+6. Se acertou, o jeepney ganha um enfeite. Aperte **Vamos em frente!** para ir à próxima parada.
+7. Depois de cinco paradas, a viagem termina e você ganha uma cor nova. Este é um bom lugar para descansar.
+
+### Use seus próprios números
+
+1. Aperte **Meus números**.
+2. Escolha **+ Subir** para somar ou **− Descer** para subtrair.
+3. Escolha os dois números com os botões pequenos **+** e **−**. O jeepney tem 20 lugares.
+4. Aperte **Já!**
+
+- **Eu respondo**: a criança responde depois dos pulos.
+- **Diga de outro jeito**: conta a mesma soma com outras palavras.
+- **Recomeçar**: as crianças voltam ao começo.
+
+### Dicas para os adultos
+
+- Pergunte "Alguém subiu ou alguém desceu?" antes de pedir o número.
+- Cada criança a bordo usa um número. O último número é quantas estão a bordo.
+- Uma viagem por dia é suficiente.
+- A **Voz** só lê em voz alta se o aparelho tiver uma voz para o idioma escolhido.
+- Os prêmios e o progresso ficam salvos só no navegador desse aparelho.
 
 ## Credits
 
