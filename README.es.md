@@ -14,6 +14,7 @@ Un jeepney de juguete enseña a sumar y restar. Los niños suben para sumar y ba
 - Tres viajes de cinco paradas cada uno, con adornos y colores para ganar
 - Modo "Mis números" para cualquier cuenta hasta 20
 - Se puede escribir la respuesta antes o después de los saltos
+- Se instala en iPads, teléfonos, tabletas y computadoras, y después funciona sin internet
 - Un botón **Cómo jugar** dentro del juego
 - Sin cronómetro y sin perder puntos
 
@@ -21,11 +22,22 @@ Un jeepney de juguete enseña a sumar y restar. Los niños suben para sumar y ba
 
 ### Abre el juego
 
-1. Abre [`hop-on-hop-off/index.html`](hop-on-hop-off/index.html) en GitHub y haz clic en **Download raw file**.
-2. Abre el archivo descargado en un navegador actual, como Chrome, Edge, Firefox o Safari. Funciona sin internet.
-3. Elige **Español** en la parte de arriba de la página.
+Abre este enlace en un iPad, teléfono, tableta o computadora:
 
-En un iPhone o iPad, el archivo puede abrirse solo como vista previa, sin que funcionen los botones. Usa una computadora o un dispositivo Android.
+**[Jugar a Sube y baja](https://davidwisniewski001.github.io/Addition_Math_Games/hop-on-hop-off/)**
+
+Elige **Español** en la parte de arriba de la página.
+
+### Instálalo y juega sin internet
+
+1. Pon el juego en el dispositivo:
+   - **iPad o iPhone:** abre el enlace en Safari, toca **Compartir** y luego **Agregar a Inicio**.
+   - **Android:** abre el enlace en Chrome y toca **Instalar el juego** cerca del final de la página, o elige **Agregar a la pantalla principal** en el menú.
+   - **Computadora:** abre el enlace en Chrome o Edge y elige **Instalar** en la barra de direcciones o en el menú.
+2. Abre el juego una vez desde el nuevo ícono mientras todavía tengas internet.
+3. Cuando la página diga "Guardado. El juego ya funciona sin internet", puedes apagar el internet.
+
+El juego se actualiza solo cuando el dispositivo vuelve a tener internet. En una computadora también puedes descargar [`index.html`](hop-on-hop-off/index.html) con **Download raw file** y abrirlo directamente.
 
 ### Haz un viaje
 

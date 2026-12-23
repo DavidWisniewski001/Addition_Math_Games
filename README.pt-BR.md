@@ -14,6 +14,7 @@ Um jeepney de brinquedo ensina mais e menos. As crianças sobem para somar e des
 - Três viagens de cinco paradas cada, com enfeites e cores para ganhar
 - Modo "Meus números" para qualquer conta até 20
 - Dá para digitar a resposta antes ou depois dos pulos
+- Pode ser instalado em iPads, celulares, tablets e computadores, e depois funciona sem internet
 - Um botão **Como jogar** dentro do jogo
 - Sem cronômetro e sem perder pontos
 
@@ -21,11 +22,22 @@ Um jeepney de brinquedo ensina mais e menos. As crianças sobem para somar e des
 
 ### Abra o jogo
 
-1. Abra [`hop-on-hop-off/index.html`](hop-on-hop-off/index.html) aqui no GitHub e clique em **Download raw file**.
-2. Abra o arquivo baixado em um navegador atual, como Chrome, Edge, Firefox ou Safari. Ele funciona sem internet.
-3. Escolha **Português** no alto da página.
+Abra este link em um iPad, celular, tablet ou computador:
 
-No iPhone ou iPad, o arquivo pode abrir só como uma prévia em que os botões não funcionam. Use um computador ou um aparelho Android.
+**[Jogar Sobe e desce](https://davidwisniewski001.github.io/Addition_Math_Games/hop-on-hop-off/)**
+
+Escolha **Português** no alto da página.
+
+### Instale e jogue sem internet
+
+1. Coloque o jogo no aparelho:
+   - **iPad ou iPhone:** abra o link no Safari, toque em **Compartilhar** e depois em **Adicionar à Tela de Início**.
+   - **Android:** abra o link no Chrome e toque em **Instalar o jogo** perto do fim da página, ou escolha **Adicionar à tela inicial** no menu.
+   - **Computador:** abra o link no Chrome ou no Edge e escolha **Instalar** na barra de endereço ou no menu.
+2. Abra o jogo uma vez pelo novo ícone enquanto ainda tiver internet.
+3. Quando a página disser "Salvo. O jogo já funciona sem internet", você pode desligar a internet.
+
+O jogo se atualiza sozinho quando o aparelho volta a ter internet. No computador, você também pode baixar o [`index.html`](hop-on-hop-off/index.html) com **Download raw file** e abri-lo diretamente.
 
 ### Faça uma viagem
 

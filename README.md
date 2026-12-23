@@ -14,6 +14,7 @@ A toy jeepney teaches plus and minus. Children get on to add and get off to subt
 - Three story trips of five stops each, with decorations and paint colours to win
 - "My numbers" mode for any sum up to 20
 - Type an answer before or after the children hop
+- Installs on iPads, phones, tablets and computers, and then works without internet
 - A **How to play** button inside the game
 - No timers, streaks or lost points
 
@@ -21,11 +22,22 @@ A toy jeepney teaches plus and minus. Children get on to add and get off to subt
 
 ### Open the game
 
-1. Open [`hop-on-hop-off/index.html`](hop-on-hop-off/index.html) on GitHub and click the **Download raw file** button.
-2. Open the downloaded file in a current web browser, such as Chrome, Edge, Firefox or Safari. It works offline.
-3. Choose **English**, **Tagalog**, **Português** or **Español** at the top of the page.
+Open this link on an iPad, phone, tablet or computer:
 
-On an iPhone or iPad, a downloaded file may open only as a preview in which the buttons do not work. Use a computer or an Android device instead.
+**[Play Hop on, hop off](https://davidwisniewski001.github.io/Addition_Math_Games/hop-on-hop-off/)**
+
+Choose **English**, **Tagalog**, **Português** or **Español** at the top of the page.
+
+### Install it and play without internet
+
+1. Add the game to the device:
+   - **iPad or iPhone:** open the link in Safari, tap **Share**, then **Add to Home Screen**.
+   - **Android:** open the link in Chrome and tap **Install the game** near the bottom of the page, or choose **Add to Home screen** in the menu.
+   - **Computer:** open the link in Chrome or Edge and choose **Install** in the address bar or menu.
+2. Open the game once from its new icon while you still have internet.
+3. When the page says "Saved. The game works without internet now", you can turn the internet off.
+
+The game updates itself when the device is online again. On a computer, you can instead download [`index.html`](hop-on-hop-off/index.html) with **Download raw file** and open it directly.
 
 ### Take a story trip
 

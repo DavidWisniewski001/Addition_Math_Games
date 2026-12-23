@@ -14,6 +14,7 @@ Isang laruang dyip ang nagtuturo ng plus at minus. Sumasakay ang mga bata para m
 - Tatlong biyahe na may tig-limang hintuan, at may mga dekorasyon at kulay na mapapanalunan
 - "Numero ko" para sa anumang bilang hanggang 20
 - Puwedeng i-type ang sagot bago o pagkatapos gumalaw ang mga bata
+- Nai-install sa iPad, telepono, tablet at computer, at gumagana pagkatapos kahit walang internet
 - May button na **Paano maglaro** sa loob ng laro
 - Walang orasan, at walang nababawas na puntos
 
@@ -21,11 +22,22 @@ Isang laruang dyip ang nagtuturo ng plus at minus. Sumasakay ang mga bata para m
 
 ### Buksan ang laro
 
-1. Buksan ang [`hop-on-hop-off/index.html`](hop-on-hop-off/index.html) dito sa GitHub at i-click ang **Download raw file**.
-2. Buksan ang na-download na file sa bagong bersyon ng web browser, gaya ng Chrome, Edge, Firefox o Safari. Gumagana ito kahit walang internet.
-3. Piliin ang **Tagalog**, **English**, **Português** o **Español** sa itaas ng pahina.
+Buksan ang link na ito sa iPad, telepono, tablet o computer:
 
-Sa iPhone o iPad, maaaring preview lang ang lumabas at hindi gumana ang mga button. Gumamit na lang ng computer o Android.
+**[Maglaro ng Sakay, baba](https://davidwisniewski001.github.io/Addition_Math_Games/hop-on-hop-off/)**
+
+Piliin ang **Tagalog**, **English**, **Português** o **Español** sa itaas ng pahina.
+
+### I-install at maglaro kahit walang internet
+
+1. Idagdag ang laro sa device:
+   - **iPad o iPhone:** buksan ang link sa Safari, pindutin ang **Share**, saka ang **Add to Home Screen**.
+   - **Android:** buksan ang link sa Chrome at pindutin ang **I-install ang laro** malapit sa ibaba ng pahina, o piliin ang **Add to Home screen** sa menu.
+   - **Computer:** buksan ang link sa Chrome o Edge at piliin ang **Install** sa address bar o menu.
+2. Buksan ang laro nang isang beses mula sa bagong icon habang may internet pa.
+3. Kapag nakasulat na sa pahina ang "Naka-save na. Gumagana na ang laro kahit walang internet", puwede nang patayin ang internet.
+
+Kusang nag-a-update ang laro kapag may internet ulit ang device. Sa computer, puwede ring i-download ang [`index.html`](hop-on-hop-off/index.html) gamit ang **Download raw file** at buksan ito nang direkta.
 
 ### Sumama sa biyahe
 
