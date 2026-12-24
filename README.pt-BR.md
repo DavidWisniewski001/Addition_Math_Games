@@ -120,11 +120,15 @@ O fazendeiro cuida do pomar, das vacas, dos porcos, das galinhas, dos patos e do
 
 - Números de dois, três ou quatro algarismos, quase sempre com reagrupamento
 - Problemas de um e de dois passos
+- Um relógio para ler, acertar movendo os ponteiros e usar para somar e subtrair tempo
+- Um relógio de bolso que mostra a hora da fazenda e avança quando uma tarefa termina
 - Uma cena no pomar em que as maçãs caem nas cestas e a resposta certa enche a carroça
 - Ajuda em três etapas: um desenho, o começo da conta e a conta toda
 - Português do Brasil, inglês, tagalo e espanhol
 - Pode ser instalado e funciona sem internet, com os mesmos passos acima
-- Sem cronômetro e sem perder pontos
+- Sem contagem regressiva e sem perder pontos
+
+![Um relógio grande na parede do celeiro, com botões para mover os ponteiros](run-the-farm/preview-clock-pt-BR.png)
 
 ### Jogue um dia
 
@@ -132,8 +136,9 @@ O fazendeiro cuida do pomar, das vacas, dos porcos, das galinhas, dos patos e do
 2. Escolha uma tarefa na fazenda ou nos botões. Leia a história, digite a resposta e aperte **Conferir**.
 3. Se a resposta não estiver certa, o jogo diz o que olhar. O botão embaixo dos números mostra uma ajuda.
 4. A doca separa cada resposta em milhares, centenas, dezenas e unidades.
-5. Quando as seis tarefas estiverem prontas, vá ao **Mercado**. Some o que ganhou, escolha até três animais ou árvores e calcule as moedas que sobram.
-6. Encha a fazenda. Acertar na primeira vez, sem ajuda, dá uma fita.
+5. Escolha o **Relógio** para responder a três perguntas sobre as horas. Toque no relógio de bolso para conferir sua leitura.
+6. Quando as sete tarefas estiverem prontas, vá ao **Mercado**. Some o que ganhou, escolha até três animais ou árvores e calcule as moedas que sobram.
+7. Encha a fazenda. Acertar na primeira vez, sem ajuda, dá uma fita.
 
 Mudar o tamanho dos números recomeça as tarefas do dia.
 

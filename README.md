@@ -120,11 +120,15 @@ A farmer runs an orchard, cows, pigs, chickens, ducks and horses, and every job 
 
 - Two-digit, three-digit or four-digit numbers, almost always with carrying or borrowing
 - One-step and two-step problems
+- A clock to read, set by moving its hands, and use to add and subtract time
+- A pocket watch that shows the farm's time and moves on as jobs are finished
 - An orchard scene where the apples drop into baskets and a right answer fills the cart
 - Hints in three stages: a drawing, the start of the working, then all of it
 - English, Tagalog, Brazilian Portuguese and Spanish
 - Installs and works without internet, with the same steps as above
-- No timers and no lost points
+- No countdowns and no lost points
+
+![A big clock on a barn wall, with buttons to move its hands](run-the-farm/preview-clock.png)
 
 ### Play a day
 
@@ -132,8 +136,9 @@ A farmer runs an orchard, cows, pigs, chickens, ducks and horses, and every job 
 2. Pick a job by tapping the farm or its button. Read the story, type the answer and press **Check**.
 3. If the answer is not right, the game says what to look at. The button under the number pad shows a hint.
 4. The loading dock packs each answer into thousands, hundreds, tens and ones.
-5. When all six jobs are done, go to the **Market**. Add up what you earned, choose up to three animals or trees, and work out the coins you have left.
-6. Fill the farm. A right first answer without hints wins a ribbon.
+5. Pick the **Clock** to answer three questions about time. Tap the pocket watch to check what you read.
+6. When all seven jobs are done, go to the **Market**. Add up what you earned, choose up to three animals or trees, and work out the coins you have left.
+7. Fill the farm. A right first answer without hints wins a ribbon.
 
 Changing the size of the numbers starts the day's jobs again.
 

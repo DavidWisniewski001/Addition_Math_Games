@@ -1,7 +1,7 @@
 // Keeps a copy of the game on the device so it opens with no internet.
 // VERSION must change whenever any file below changes; devices then fetch the new copy
 // the next time they are online, and show it the time after that.
-const VERSION = "b369bf2250";
+const VERSION = "aaef4ab12d";
 const PREFIX = "run-the-farm-";
 const FILES = ["./", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"];
 

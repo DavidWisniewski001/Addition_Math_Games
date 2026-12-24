@@ -120,11 +120,15 @@ Pinapatakbo ng magsasaka ang taniman ng mansanas at ang mga baka, baboy, manok, 
 
 - Mga numerong may dalawa, tatlo o apat na digit, at halos laging may regrouping
 - Mga problemang may isa o dalawang hakbang
+- Orasang binabasa, itinatakda gamit ang mga kamay nito, at ginagamit sa pagdagdag at pagbawas ng oras
+- Relong pambulsa na nagpapakita ng oras sa bukid at umaabante kapag may natapos na gawain
 - Eksena sa taniman kung saan nahuhulog ang mga mansanas sa basket, at napupuno ang kariton kapag tama ang sagot
 - Tatlong antas ng tulong: drawing, simula ng solusyon, at buong solusyon
 - Tagalog, English, Portuguese ng Brazil at Spanish
 - Nai-install at gumagana kahit walang internet, sa parehong mga hakbang sa itaas
-- Walang orasan, at walang nababawas na puntos
+- Walang timer, at walang nababawas na puntos
+
+![Malaking orasan sa dingding ng kamalig, may mga button para igalaw ang mga kamay](run-the-farm/preview-clock-tl.png)
 
 ### Maglaro ng isang araw
 
@@ -132,8 +136,9 @@ Pinapatakbo ng magsasaka ang taniman ng mansanas at ang mga baka, baboy, manok, 
 2. Pumili ng gawain sa bukid o sa mga button. Basahin ang kuwento, i-type ang sagot at pindutin ang **Suriin**.
 3. Kung hindi pa tama, sasabihin ng laro kung ano ang dapat tingnan. May tulong sa button sa ilalim ng mga numero.
 4. Inaayos sa daungan ang bawat sagot sa libuhan, daanan, sampuan at isahan.
-5. Kapag tapos na ang anim na gawain, pumunta sa **Palengke**. Bilangin ang kinita, pumili ng hanggang tatlong hayop o puno, at kuwentahin ang natirang barya.
-6. Punuin ang bukid. May laso kapag tama sa unang subok nang walang tulong.
+5. Piliin ang **Orasan** para sagutin ang tatlong tanong tungkol sa oras. Pindutin ang relong pambulsa para tingnan kung tama ang basa mo.
+6. Kapag tapos na ang pitong gawain, pumunta sa **Palengke**. Bilangin ang kinita, pumili ng hanggang tatlong hayop o puno, at kuwentahin ang natirang barya.
+7. Punuin ang bukid. May laso kapag tama sa unang subok nang walang tulong.
 
 Magsisimula ulit ang mga gawain ng araw kapag pinalitan ang laki ng mga numero.
 

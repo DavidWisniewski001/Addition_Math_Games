@@ -120,11 +120,15 @@ El granjero lleva el huerto, las vacas, los cerdos, las gallinas, los patos y lo
 
 - Números de dos, tres o cuatro cifras, casi siempre con reagrupación
 - Problemas de uno y de dos pasos
+- Un reloj para leer, poner en hora moviendo las agujas y usar para sumar y restar tiempo
+- Un reloj de bolsillo que muestra la hora de la granja y avanza al terminar cada tarea
 - Una escena en el huerto donde las manzanas caen en las canastas y la respuesta correcta llena la carreta
 - Ayuda en tres etapas: un dibujo, el comienzo de la cuenta y la cuenta entera
 - Español, inglés, tagalo y portugués de Brasil
 - Se instala y funciona sin internet, con los mismos pasos de arriba
-- Sin cronómetro y sin perder puntos
+- Sin cuenta atrás y sin perder puntos
+
+![Un reloj grande en la pared del granero, con botones para mover las agujas](run-the-farm/preview-clock-es.png)
 
 ### Juega un día
 
@@ -132,8 +136,9 @@ El granjero lleva el huerto, las vacas, los cerdos, las gallinas, los patos y lo
 2. Elige una tarea en la granja o con los botones. Lee la historia, escribe la respuesta y pulsa **Comprobar**.
 3. Si la respuesta no es correcta, el juego dice qué mirar. El botón debajo de los números muestra una ayuda.
 4. El muelle separa cada respuesta en millares, centenas, decenas y unidades.
-5. Cuando termines las seis tareas, ve al **Mercado**. Suma lo que ganaste, elige hasta tres animales o árboles y calcula las monedas que te quedan.
-6. Llena la granja. Acertar a la primera, sin ayuda, da una cinta.
+5. Elige el **Reloj** para responder tres preguntas sobre la hora. Toca el reloj de bolsillo para comprobar tu lectura.
+6. Cuando termines las siete tareas, ve al **Mercado**. Suma lo que ganaste, elige hasta tres animales o árboles y calcula las monedas que te quedan.
+7. Llena la granja. Acertar a la primera, sin ayuda, da una cinta.
 
 Cambiar el tamaño de los números reinicia las tareas del día.
 
