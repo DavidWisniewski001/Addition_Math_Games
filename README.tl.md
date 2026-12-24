@@ -68,6 +68,23 @@ Kusang nag-a-update ang laro kapag may internet ulit ang device. Sa computer, pu
 - Babasahin lang ng **Boses** ang mga pangungusap kung may boses ang device para sa wikang iyon. Maraming device ang walang boses na Tagalog, kaya magbasa nang sabay.
 - Sa browser lang ng device na iyon nase-save ang mga premyo at ang narating sa biyahe.
 
+## Lipad, rocket!
+
+![Laruang rocket sa lunsaran](blast-off/preview-tl.png)
+
+Larong rocket na may orasan. Magbilang pababa hanggang sero para lumipad, saka magbilang, magdagdag at magbawas ng mga planeta, asteroid at black hole sa kalawakan.
+
+**[Laruin ang Lipad, rocket!](https://davidwisniewski001.github.io/Addition_Math_Games/blast-off/)**
+
+1. Piliin ang pinakamalaking numero: 5, 10 o 20.
+2. Pindutin ang mga numero ayon sa pagkakasunod hanggang sero. May nasusunog na mitsa ang bawat numero. Kapag naubos ang mitsa o mali ang numero, puputok ang rocket at ligtas na bababa ang piloto.
+3. Sa kalawakan, tapusin ang anim na misyon bago maubos ang gasolina: dalawang pagbilang, dalawang pagdagdag at dalawang pagbawas. May bituin kapag tama agad ang sagot.
+4. Lumapag sa bagong planeta, tingnan ang oras ng lipad, at manalo ng bagong kulay para sa rocket.
+
+- Bago at random ang mga tanong sa bawat lipad. Tinatandaan ng laro ang mga naitanong na sa device na iyon, at umuulit lang ito kapag naubos na ang lahat ng tanong sa antas na iyon.
+- Pindutin ang **Orasan** para gawing mabagal o mabilis.
+- Nai-install ito at gumagana kahit walang internet, gaya ng laro sa itaas.
+
 ## Mga font
 
 Kasama sa pahina ang mga font na Andika at Lilita One sa ilalim ng SIL Open Font License.
