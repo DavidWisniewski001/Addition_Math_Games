@@ -85,6 +85,27 @@ Larong rocket na may orasan. Magbilang pababa hanggang sero para lumipad, saka m
 - Pindutin ang **Orasan** para gawing mabagal o mabilis.
 - Nai-install ito at gumagana kahit walang internet, gaya ng laro sa itaas.
 
+## Pizzeria
+
+![Laruang tindahan ng pizza na may kusinero, pugon at suki](pizza-shop/preview-tl.png)
+
+Magpatakbo ng tindahan ng pizza gamit ang plus at minus. Apat na maliliit na gawain ang dala ng bawat suki, at ginagamit ang bawat sagot sa susunod.
+
+**[Laruin ang Pizzeria](https://davidwisniewski001.github.io/Addition_Math_Games/pizza-shop/)**
+
+1. **Gawin ang pizza.** Basahin ang order, saka pindutin ang tamang kahon ng sahog para maglagay nang paisa-isa, o pindutin ang **Sige!**
+2. **Nagbago ang isip.** Gusto ng suki ng mas marami o mas kaunting sahog. Magdagdag o mag-alis.
+3. **Kuwentahin ang bayad.** Pagsamahin ang dalawang presyo.
+4. **Ibigay ang sukli.** Papasok sa kaha ang bayad, at ibabalik sa suki ang matitirang piso sa tray.
+
+Sa bawat gawain, i-type ang sagot at pindutin ang **Suriin**. Puwedeng manghula bago gumalaw ang mga piraso. Kapag mali ang sagot, sabay na bibilangin ang mga piraso at walang nawawala.
+
+- May tatlong oras, **Umaga**, **Tanghali** at **Gabi**, na may tig-tatlong suki. May dekorasyon para sa bawat suki, at bagong kulay ng pugon kapag natapos ang isang oras.
+- Sa **Mas mahirap**, mas malaki ang mga numero, nakatago ang ilan, at lalabas lang ang mga pagpipilian pagkatapos sumubok. Sa **Mas madali**, may numero ang lahat.
+- Sa **Numero ko**, puwedeng magtakda ng sariling bilang ng sahog o sukli hanggang 20.
+- Piso ang halaga ng bawat barya.
+- Nai-install ito at gumagana kahit walang internet, gaya ng unang laro.
+
 ## Patakbuhin ang Bukid
 
 ![Taniman ng mansanas na may basket sa dulo ng bawat hanay](run-the-farm/preview-tl.png)

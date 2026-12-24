@@ -1,0 +1,36 @@
+{
+  "id": "./",
+  "name": "Pizza shop",
+  "short_name": "Pizza shop",
+  "description": "Run a toy pizza shop: make the pizza, add up the bill and give the change. In English, Tagalog, Portuguese and Spanish.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#d93a22",
+  "theme_color": "#d93a22",
+  "lang": "en",
+  "categories": [
+    "education",
+    "games",
+    "kids"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
