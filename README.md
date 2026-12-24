@@ -85,6 +85,27 @@ A timed rocket game. Count down to zero to launch, then count, add and subtract 
 - **Timer** switches between slow and fast.
 - It installs and works without internet in the same way as the game above.
 
+## Pizza shop
+
+![A toy pizza shop with a chef, an oven and a customer](pizza-shop/preview.png)
+
+Run a pizza counter with plus and minus. Each customer brings four small jobs, and each answer is used in the next one.
+
+**[Play Pizza shop](https://davidwisniewski001.github.io/Addition_Math_Games/pizza-shop/)**
+
+1. **Make the pizza.** Read the order, then tap the right ingredient box to put on one topping at a time, or press **Go!**
+2. **A change of mind.** The customer wants more toppings, or fewer. Add them or take them off.
+3. **Add up the bill.** Put the two prices together.
+4. **Give the change.** The bill goes in the till, and the coins left on the tray go back to the customer.
+
+For each job, type the answer and press **Check**. You can guess before the pieces move. After a wrong answer, the pieces are counted together and nothing is lost.
+
+- There are three shifts, **Morning**, **Lunch** and **Evening**, with three customers each. Customers win decorations for the shop, and a finished shift wins a new oven colour.
+- **Harder** uses bigger numbers, hides some of them and shows answer buttons only after a try. **Easier** numbers everything.
+- **My numbers** sets your own toppings or change problems, up to 20.
+- Every coin is worth one.
+- It installs and works without internet in the same way as the first game.
+
 ## Credits
 
 The Andika and Lilita One fonts are embedded in the page under the SIL Open Font License.

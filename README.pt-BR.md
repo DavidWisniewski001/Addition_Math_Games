@@ -85,6 +85,27 @@ Um jogo de foguete com tempo. Conte para trás até zero para decolar e depois c
 - **Tempo** alterna entre devagar e rápido.
 - Pode ser instalado e funciona sem internet do mesmo jeito que o jogo acima.
 
+## Pizzaria
+
+![Uma pizzaria de brinquedo com cozinheiro, forno e cliente](pizza-shop/preview-pt-BR.png)
+
+Cuide do balcão de uma pizzaria usando mais e menos. Cada cliente traz quatro tarefas pequenas, e cada resposta é usada na tarefa seguinte.
+
+**[Jogar Pizzaria](https://davidwisniewski001.github.io/Addition_Math_Games/pizza-shop/)**
+
+1. **Montar a pizza.** Leia o pedido e toque na caixa certa para colocar um ingrediente de cada vez, ou aperte **Já!**
+2. **Mudou de ideia.** O cliente quer mais ou menos ingredientes. Coloque ou tire.
+3. **Somar a conta.** Junte os dois preços.
+4. **Dar o troco.** A conta vai para o caixa, e as moedas que sobram na bandeja voltam para o cliente.
+
+Em cada tarefa, digite a resposta e aperte **Conferir**. Dá para dar um palpite antes de as peças se moverem. Depois de um erro, as peças são contadas uma a uma e nada se perde.
+
+- São três turnos, **Manhã**, **Almoço** e **Noite**, com três clientes cada. Cada cliente vale um enfeite, e um turno completo vale uma cor nova para o forno.
+- **Mais difícil** usa números maiores, esconde alguns e só mostra os botões de resposta depois de uma tentativa. Em **Mais fácil**, tudo tem número.
+- **Meus números** permite escolher seus próprios ingredientes ou trocos, até 20.
+- Cada moeda vale um.
+- Pode ser instalado e funciona sem internet do mesmo jeito que o primeiro jogo.
+
 ## Créditos
 
 As fontes Andika e Lilita One estão incluídas na página sob a SIL Open Font License.

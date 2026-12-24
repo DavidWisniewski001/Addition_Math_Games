@@ -85,6 +85,27 @@ Un juego de cohetes con tiempo. Cuenta hacia atrás hasta cero para despegar y l
 - **Tiempo** cambia entre lento y rápido.
 - Se instala y funciona sin internet igual que el juego de arriba.
 
+## Pizzería
+
+![Una pizzería de juguete con cocinero, horno y cliente](pizza-shop/preview-es.png)
+
+Atiende el mostrador de una pizzería sumando y restando. Cada cliente trae cuatro tareas pequeñas, y cada respuesta se usa en la siguiente.
+
+**[Jugar a Pizzería](https://davidwisniewski001.github.io/Addition_Math_Games/pizza-shop/)**
+
+1. **Hacer la pizza.** Lee el pedido y toca la caja correcta para poner un ingrediente a la vez, o pulsa **¡Ya!**
+2. **Cambio de idea.** El cliente quiere más o menos ingredientes. Ponlos o quítalos.
+3. **Sumar la cuenta.** Junta los dos precios.
+4. **Dar el cambio.** La cuenta va a la caja, y las monedas que quedan en la bandeja vuelven al cliente.
+
+En cada tarea, escribe la respuesta y pulsa **Revisar**. Se puede adivinar antes de que se muevan las piezas. Después de un error, las piezas se cuentan una por una y no se pierde nada.
+
+- Hay tres turnos, **Mañana**, **Almuerzo** y **Noche**, con tres clientes cada uno. Cada cliente gana un adorno, y un turno completo gana un color nuevo para el horno.
+- **Más difícil** usa números más grandes, esconde algunos y solo muestra los botones de respuesta después de un intento. En **Más fácil**, todo tiene número.
+- **Mis números** permite elegir tus propios ingredientes o cambios, hasta 20.
+- Cada moneda vale uno.
+- Se instala y funciona sin internet igual que el primer juego.
+
 ## Créditos
 
 Las fuentes Andika y Lilita One están incluidas en la página bajo la SIL Open Font License.
