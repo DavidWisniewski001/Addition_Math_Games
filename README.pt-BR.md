@@ -74,6 +74,8 @@ O jogo se atualiza sozinho quando o aparelho volta a ter internet. No computador
 
 ![Um foguete de brinquedo na base de lançamento](blast-off/preview-pt-BR.png)
 
+**[Assista ao vídeo de 45 segundos](blast-off/promo/video-landscape-pt-BR.mp4)** · [Vídeos e imagens para compartilhar](blast-off/promo/README.md)
+
 Um jogo de foguete com tempo. Conte para trás até zero para decolar e depois conte, some e subtraia planetas, asteroides e buracos negros no espaço.
 
 **[Jogar Decolar!](https://davidwisniewski001.github.io/Addition_Math_Games/blast-off/)**
