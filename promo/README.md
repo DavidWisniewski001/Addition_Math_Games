@@ -2,7 +2,7 @@
 
 Free to share. Post them, print them, or send them to a family or a teacher.
 
-- **Videos** are square, about 20 to 50 seconds, and show real play. Most use the game's own sounds. Run the Farm is a silent game, so its video has a short tune added.
+- **Videos** are square, about 20 to 50 seconds, and show real play. Most use the game's own sounds. Around Town and Run the Farm have music added.
 - **Blast off!** also has wide and tall videos.
 - **Square pictures** (1080 × 1080) suit Facebook and Instagram posts.
 - **Phone stories** (1080 × 1920) suit Facebook and Instagram stories.
