@@ -106,6 +106,33 @@ En cada tarea, escribe la respuesta y pulsa **Revisar**. Se puede adivinar antes
 - Cada moneda vale uno.
 - Se instala y funciona sin internet igual que el primer juego.
 
+## Lleva la Granja
+
+![Un huerto de manzanos con una canasta al final de cada fila](run-the-farm/preview-es.png)
+
+El granjero lleva el huerto, las vacas, los cerdos, las gallinas, los patos y los caballos, y cada tarea es un problema con historia. Es el juego más difícil, para niños que ya suman y restan números pequeños.
+
+**[Jugar a Lleva la Granja](https://davidwisniewski001.github.io/Addition_Math_Games/run-the-farm/)**
+
+- Números de dos, tres o cuatro cifras, casi siempre con reagrupación
+- Problemas de uno y de dos pasos
+- Una escena en el huerto donde las manzanas caen en las canastas y la respuesta correcta llena la carreta
+- Ayuda en tres etapas: un dibujo, el comienzo de la cuenta y la cuenta entera
+- Español, inglés, tagalo y portugués de Brasil
+- Se instala y funciona sin internet, con los mismos pasos de arriba
+- Sin cronómetro y sin perder puntos
+
+### Juega un día
+
+1. Elige el tamaño de los **Números** en la parte de arriba de la página.
+2. Elige una tarea en la granja o con los botones. Lee la historia, escribe la respuesta y pulsa **Comprobar**.
+3. Si la respuesta no es correcta, el juego dice qué mirar. El botón debajo de los números muestra una ayuda.
+4. El muelle separa cada respuesta en millares, centenas, decenas y unidades.
+5. Cuando termines las seis tareas, ve al **Mercado**. Suma lo que ganaste, elige hasta tres animales o árboles y calcula las monedas que te quedan.
+6. Llena la granja. Acertar a la primera, sin ayuda, da una cinta.
+
+Cambiar el tamaño de los números reinicia las tareas del día.
+
 ## Créditos
 
-Las fuentes Andika y Lilita One están incluidas en la página bajo la SIL Open Font License.
+Las fuentes Andika, Lilita One y Baloo 2 están incluidas en las páginas bajo la SIL Open Font License. Lleva la Granja está dibujado con el kit Anatomy (MIT). Mira [LICENSES.txt](run-the-farm/LICENSES.txt).

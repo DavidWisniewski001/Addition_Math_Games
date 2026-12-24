@@ -106,6 +106,33 @@ Sa bawat gawain, i-type ang sagot at pindutin ang **Suriin**. Puwedeng manghula 
 - Piso ang halaga ng bawat barya.
 - Nai-install ito at gumagana kahit walang internet, gaya ng unang laro.
 
+## Patakbuhin ang Bukid
+
+![Taniman ng mansanas na may basket sa dulo ng bawat hanay](run-the-farm/preview-tl.png)
+
+Pinapatakbo ng magsasaka ang taniman ng mansanas at ang mga baka, baboy, manok, pato at kabayo. Bawat gawain ay isang problema sa kuwento. Mas mahirap ang larong ito, para sa mga batang marunong nang magdagdag at magbawas ng maliliit na numero.
+
+**[Maglaro ng Patakbuhin ang Bukid](https://davidwisniewski001.github.io/Addition_Math_Games/run-the-farm/)**
+
+- Mga numerong may dalawa, tatlo o apat na digit, at halos laging may regrouping
+- Mga problemang may isa o dalawang hakbang
+- Eksena sa taniman kung saan nahuhulog ang mga mansanas sa basket, at napupuno ang kariton kapag tama ang sagot
+- Tatlong antas ng tulong: drawing, simula ng solusyon, at buong solusyon
+- Tagalog, English, Portuguese ng Brazil at Spanish
+- Nai-install at gumagana kahit walang internet, sa parehong mga hakbang sa itaas
+- Walang orasan, at walang nababawas na puntos
+
+### Maglaro ng isang araw
+
+1. Piliin ang laki ng **Mga numero** sa itaas ng pahina.
+2. Pumili ng gawain sa bukid o sa mga button. Basahin ang kuwento, i-type ang sagot at pindutin ang **Suriin**.
+3. Kung hindi pa tama, sasabihin ng laro kung ano ang dapat tingnan. May tulong sa button sa ilalim ng mga numero.
+4. Inaayos sa daungan ang bawat sagot sa libuhan, daanan, sampuan at isahan.
+5. Kapag tapos na ang anim na gawain, pumunta sa **Palengke**. Bilangin ang kinita, pumili ng hanggang tatlong hayop o puno, at kuwentahin ang natirang barya.
+6. Punuin ang bukid. May laso kapag tama sa unang subok nang walang tulong.
+
+Magsisimula ulit ang mga gawain ng araw kapag pinalitan ang laki ng mga numero.
+
 ## Mga font
 
-Kasama sa pahina ang mga font na Andika at Lilita One sa ilalim ng SIL Open Font License.
+Kasama sa mga pahina ang mga font na Andika, Lilita One at Baloo 2 sa ilalim ng SIL Open Font License. Iginuhit ang Patakbuhin ang Bukid gamit ang Anatomy kit (MIT). Tingnan ang [LICENSES.txt](run-the-farm/LICENSES.txt).
