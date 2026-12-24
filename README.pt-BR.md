@@ -10,6 +10,8 @@ Jogos para o navegador que ajudam crianças a aprender a somar e subtrair.
 
 ![Um jeepney de brinquedo com crianças subindo](hop-on-hop-off/preview-pt-BR.png)
 
+**[Assista ao vídeo](promo/hop-on-hop-off/portuguese/video.mp4)** · [Imagens para compartilhar](promo/README.md#hop-on-hop-off)
+
 Um jeepney de brinquedo ensina mais e menos. As crianças sobem para somar e descem para subtrair, e cada parte da frase fica acima da sua parte da conta. Feito para crianças de cerca de 7 anos que têm facilidade com as palavras.
 
 - Português do Brasil, inglês, tagalo e espanhol, com um seletor no alto da página
@@ -97,6 +99,8 @@ Cuide do balcão de uma pizzaria usando mais e menos. Cada cliente traz quatro t
 
 **[Jogar Pizzaria](https://davidwisniewski001.github.io/Addition_Math_Games/pizza-shop/)**
 
+**[Assista ao vídeo](promo/pizza-shop/portuguese/video.mp4)** · [Imagens para compartilhar](promo/README.md#pizza-shop)
+
 1. **Montar a pizza.** Leia o pedido e toque na caixa certa para colocar um ingrediente de cada vez, ou aperte **Já!**
 2. **Mudou de ideia.** O cliente quer mais ou menos ingredientes. Coloque ou tire.
 3. **Somar a conta.** Junte os dois preços.
@@ -117,6 +121,8 @@ Em cada tarefa, digite a resposta e aperte **Conferir**. Dá para dar um palpite
 O fazendeiro cuida do pomar, das vacas, dos porcos, das galinhas, dos patos e dos cavalos, e cada tarefa é um problema com história. É o jogo mais difícil, para crianças que já somam e subtraem números pequenos.
 
 **[Jogar Cuide da Fazenda](https://davidwisniewski001.github.io/Addition_Math_Games/run-the-farm/)**
+
+**[Assista ao vídeo](promo/run-the-farm/portuguese/video.mp4)** · [Imagens para compartilhar](promo/README.md#run-the-farm)
 
 - Números de dois, três ou quatro algarismos, quase sempre com reagrupamento
 - Problemas de um e de dois passos
@@ -149,6 +155,8 @@ Mudar o tamanho dos números recomeça as tarefas do dia.
 Escolha um país e o dinheiro dele e passeie por uma cidade de brinquedo. Conte os assentos livres para o motorista, pague a viagem e calcule o troco em cada parada. É um jogo mais difícil, para crianças que já somam e subtraem números pequenos.
 
 **[Jogar Volta na Cidade](https://davidwisniewski001.github.io/Addition_Math_Games/around-town/)**
+
+**[Assista ao vídeo](promo/around-town/portuguese/video.mp4)** · [Imagens para compartilhar](promo/README.md#around-town)
 
 - Dez países, cada um com sua moeda, suas notas e suas moedas: Filipinas, Tailândia, Índia, Quênia, Estados Unidos, México, Brasil, Reino Unido, Espanha e Japão
 - Números até 50, 200 ou 1.000

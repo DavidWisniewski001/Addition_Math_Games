@@ -10,6 +10,8 @@ Browser games that help children learn to add and subtract.
 
 ![A toy jeepney with children hopping on](hop-on-hop-off/preview.png)
 
+**[Watch the video](promo/hop-on-hop-off/english/video.mp4)** · [Pictures to share](promo/README.md#hop-on-hop-off)
+
 A toy jeepney teaches plus and minus. Children get on to add and get off to subtract, and each part of the story sentence sits above its part of the sum. Made for children around age 7 who are strong with words.
 
 - English, Tagalog, Brazilian Portuguese and Spanish, with a switch at the top
@@ -97,6 +99,8 @@ Run a pizza counter with plus and minus. Each customer brings four small jobs, a
 
 **[Play Pizza shop](https://davidwisniewski001.github.io/Addition_Math_Games/pizza-shop/)**
 
+**[Watch the video](promo/pizza-shop/english/video.mp4)** · [Pictures to share](promo/README.md#pizza-shop)
+
 1. **Make the pizza.** Read the order, then tap the right ingredient box to put on one topping at a time, or press **Go!**
 2. **A change of mind.** The customer wants more toppings, or fewer. Add them or take them off.
 3. **Add up the bill.** Put the two prices together.
@@ -117,6 +121,8 @@ For each job, type the answer and press **Check**. You can guess before the piec
 A farmer runs an orchard, cows, pigs, chickens, ducks and horses, and every job is a word problem. This is the harder game, for children who already add and subtract small numbers.
 
 **[Play Run the Farm](https://davidwisniewski001.github.io/Addition_Math_Games/run-the-farm/)**
+
+**[Watch the video](promo/run-the-farm/english/video.mp4)** · [Pictures to share](promo/README.md#run-the-farm)
 
 - Two-digit, three-digit or four-digit numbers, almost always with carrying or borrowing
 - One-step and two-step problems
@@ -149,6 +155,8 @@ Changing the size of the numbers starts the day's jobs again.
 Pick a country and its money, then travel round a toy town. Count the free seats for the driver, pay the fare, and work out the change at every stop. A harder game, for children who already add and subtract small numbers.
 
 **[Play Around Town](https://davidwisniewski001.github.io/Addition_Math_Games/around-town/)**
+
+**[Watch the video](promo/around-town/english/video.mp4)** · [Pictures to share](promo/README.md#around-town)
 
 - Ten countries, each with its own currency, notes and coins: the Philippines, Thailand, India, Kenya, the United States, Mexico, Brazil, the United Kingdom, Spain and Japan
 - Numbers up to 50, 200 or 1,000

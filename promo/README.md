@@ -2,7 +2,8 @@
 
 Free to share. Post them, print them, or send them to a family or a teacher.
 
-- **Videos** are square, about 20 to 35 seconds, and show real play with the game's own sounds.
+- **Videos** are square, about 20 to 50 seconds, and show real play. Most use the game's own sounds. Run the Farm is a silent game, so its video has a short tune added.
+- **Blast off!** also has wide and tall videos.
 - **Square pictures** (1080 × 1080) suit Facebook and Instagram posts.
 - **Phone stories** (1080 × 1920) suit Facebook and Instagram stories.
 - **Wide banners** (1200 × 630) suit links and page headers.
@@ -44,5 +45,30 @@ To save one, open it and press the download button.
 | [The town](around-town/english/square-town.jpg) | [The town](around-town/tagalog/square-town.jpg) | [The town](around-town/portuguese/square-town.jpg) | [The town](around-town/spanish/square-town.jpg) |
 | [Phone story](around-town/english/phone-story.jpg) | [Phone story](around-town/tagalog/phone-story.jpg) | [Phone story](around-town/portuguese/phone-story.jpg) | [Phone story](around-town/spanish/phone-story.jpg) |
 | [Wide banner](around-town/english/wide-banner.jpg) | [Wide banner](around-town/tagalog/wide-banner.jpg) | [Wide banner](around-town/portuguese/wide-banner.jpg) | [Wide banner](around-town/spanish/wide-banner.jpg) |
+
+## Run the Farm
+
+| English | Tagalog | Português | Español |
+| --- | --- | --- | --- |
+| [![Run the Farm: English](run-the-farm/english/square-farm.jpg)](run-the-farm/english/video.mp4) | [![Patakbuhin ang Bukid: Tagalog](run-the-farm/tagalog/square-farm.jpg)](run-the-farm/tagalog/video.mp4) | [![Cuide da Fazenda: Português](run-the-farm/portuguese/square-farm.jpg)](run-the-farm/portuguese/video.mp4) | [![Lleva la Granja: Español](run-the-farm/spanish/square-farm.jpg)](run-the-farm/spanish/video.mp4) |
+| **[Video](run-the-farm/english/video.mp4)** | **[Video](run-the-farm/tagalog/video.mp4)** | **[Video](run-the-farm/portuguese/video.mp4)** | **[Video](run-the-farm/spanish/video.mp4)** |
+| [Adding](run-the-farm/english/square-adding.jpg) | [Adding](run-the-farm/tagalog/square-adding.jpg) | [Adding](run-the-farm/portuguese/square-adding.jpg) | [Adding](run-the-farm/spanish/square-adding.jpg) |
+| [Subtracting](run-the-farm/english/square-subtracting.jpg) | [Subtracting](run-the-farm/tagalog/square-subtracting.jpg) | [Subtracting](run-the-farm/portuguese/square-subtracting.jpg) | [Subtracting](run-the-farm/spanish/square-subtracting.jpg) |
+| [Telling time](run-the-farm/english/square-clock.jpg) | [Telling time](run-the-farm/tagalog/square-clock.jpg) | [Telling time](run-the-farm/portuguese/square-clock.jpg) | [Telling time](run-the-farm/spanish/square-clock.jpg) |
+| [Hints](run-the-farm/english/square-hints.jpg) | [Hints](run-the-farm/tagalog/square-hints.jpg) | [Hints](run-the-farm/portuguese/square-hints.jpg) | [Hints](run-the-farm/spanish/square-hints.jpg) |
+| [The farm](run-the-farm/english/square-farm.jpg) | [The farm](run-the-farm/tagalog/square-farm.jpg) | [The farm](run-the-farm/portuguese/square-farm.jpg) | [The farm](run-the-farm/spanish/square-farm.jpg) |
+| [Phone story](run-the-farm/english/phone-story.jpg) | [Phone story](run-the-farm/tagalog/phone-story.jpg) | [Phone story](run-the-farm/portuguese/phone-story.jpg) | [Phone story](run-the-farm/spanish/phone-story.jpg) |
+| [Wide banner](run-the-farm/english/wide-banner.jpg) | [Wide banner](run-the-farm/tagalog/wide-banner.jpg) | [Wide banner](run-the-farm/portuguese/wide-banner.jpg) | [Wide banner](run-the-farm/spanish/wide-banner.jpg) |
+
+## Blast off!
+
+| English | Tagalog | Português | Español |
+| --- | --- | --- | --- |
+| [![Blast off! English](../blast-off/promo/picture-square-en.png)](../blast-off/promo/video-landscape-en.mp4) | [![Lipad, rocket! Tagalog](../blast-off/promo/picture-square-tl.png)](../blast-off/promo/video-landscape-tl.mp4) | [![Decolar! Português](../blast-off/promo/picture-square-pt-BR.png)](../blast-off/promo/video-landscape-pt-BR.mp4) | [![¡Despegue! Español](../blast-off/promo/picture-square-es.png)](../blast-off/promo/video-landscape-es.mp4) |
+| **[Wide video](../blast-off/promo/video-landscape-en.mp4)** | **[Wide video](../blast-off/promo/video-landscape-tl.mp4)** | **[Wide video](../blast-off/promo/video-landscape-pt-BR.mp4)** | **[Wide video](../blast-off/promo/video-landscape-es.mp4)** |
+| **[Tall video](../blast-off/promo/video-vertical-en.mp4)** | **[Tall video](../blast-off/promo/video-vertical-tl.mp4)** | **[Tall video](../blast-off/promo/video-vertical-pt-BR.mp4)** | **[Tall video](../blast-off/promo/video-vertical-es.mp4)** |
+| [Square picture](../blast-off/promo/picture-square-en.png) | [Square picture](../blast-off/promo/picture-square-tl.png) | [Square picture](../blast-off/promo/picture-square-pt-BR.png) | [Square picture](../blast-off/promo/picture-square-es.png) |
+| [Tall picture](../blast-off/promo/picture-vertical-en.png) | [Tall picture](../blast-off/promo/picture-vertical-tl.png) | [Tall picture](../blast-off/promo/picture-vertical-pt-BR.png) | [Tall picture](../blast-off/promo/picture-vertical-es.png) |
+| [Wide picture](../blast-off/promo/picture-landscape-en.png) | [Wide picture](../blast-off/promo/picture-landscape-tl.png) | [Wide picture](../blast-off/promo/picture-landscape-pt-BR.png) | [Wide picture](../blast-off/promo/picture-landscape-es.png) |
 
 [Back to the games](../README.md)

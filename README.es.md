@@ -10,6 +10,8 @@ Juegos para el navegador que ayudan a los niños a aprender a sumar y restar.
 
 ![Un jeepney de juguete con niños subiendo](hop-on-hop-off/preview-es.png)
 
+**[Mira el video](promo/hop-on-hop-off/spanish/video.mp4)** · [Imágenes para compartir](promo/README.md#hop-on-hop-off)
+
 Un jeepney de juguete enseña a sumar y restar. Los niños suben para sumar y bajan para restar, y cada parte de la frase está encima de su parte de la cuenta. Pensado para niños de unos 7 años que tienen facilidad con las palabras.
 
 - Español, inglés, tagalo y portugués de Brasil, con un selector arriba
@@ -97,6 +99,8 @@ Atiende el mostrador de una pizzería sumando y restando. Cada cliente trae cuat
 
 **[Jugar a Pizzería](https://davidwisniewski001.github.io/Addition_Math_Games/pizza-shop/)**
 
+**[Mira el video](promo/pizza-shop/spanish/video.mp4)** · [Imágenes para compartir](promo/README.md#pizza-shop)
+
 1. **Hacer la pizza.** Lee el pedido y toca la caja correcta para poner un ingrediente a la vez, o pulsa **¡Ya!**
 2. **Cambio de idea.** El cliente quiere más o menos ingredientes. Ponlos o quítalos.
 3. **Sumar la cuenta.** Junta los dos precios.
@@ -117,6 +121,8 @@ En cada tarea, escribe la respuesta y pulsa **Revisar**. Se puede adivinar antes
 El granjero lleva el huerto, las vacas, los cerdos, las gallinas, los patos y los caballos, y cada tarea es un problema con historia. Es el juego más difícil, para niños que ya suman y restan números pequeños.
 
 **[Jugar a Lleva la Granja](https://davidwisniewski001.github.io/Addition_Math_Games/run-the-farm/)**
+
+**[Mira el video](promo/run-the-farm/spanish/video.mp4)** · [Imágenes para compartir](promo/README.md#run-the-farm)
 
 - Números de dos, tres o cuatro cifras, casi siempre con reagrupación
 - Problemas de uno y de dos pasos
@@ -149,6 +155,8 @@ Cambiar el tamaño de los números reinicia las tareas del día.
 Elige un país y su dinero y recorre una ciudad de juguete. Cuenta los asientos libres para el conductor, paga el viaje y calcula el cambio en cada parada. Es un juego más difícil, para niños que ya suman y restan números pequeños.
 
 **[Jugar a Vuelta por la Ciudad](https://davidwisniewski001.github.io/Addition_Math_Games/around-town/)**
+
+**[Mira el video](promo/around-town/spanish/video.mp4)** · [Imágenes para compartir](promo/README.md#around-town)
 
 - Diez países, cada uno con su moneda y sus billetes: Filipinas, Tailandia, India, Kenia, Estados Unidos, México, Brasil, Reino Unido, España y Japón
 - Números hasta 50, 200 o 1000

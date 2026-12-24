@@ -10,6 +10,8 @@ Mga laro sa web browser na tumutulong sa mga bata na matutong magdagdag at magba
 
 ![Laruang dyip na may mga batang bumababa](hop-on-hop-off/preview-tl.png)
 
+**[Panoorin ang video](promo/hop-on-hop-off/tagalog/video.mp4)** · [Mga larawang maibabahagi](promo/README.md#hop-on-hop-off)
+
 Isang laruang dyip ang nagtuturo ng plus at minus. Sumasakay ang mga bata para magdagdag at bumababa para magbawas. Ang bawat bahagi ng pangungusap ay nasa itaas ng katapat nitong numero. Para ito sa mga batang mga 7 taong gulang na mahusay sa salita.
 
 - Tagalog, English, Portuguese ng Brazil at Spanish, at mapipili ang wika sa itaas
@@ -97,6 +99,8 @@ Magpatakbo ng tindahan ng pizza gamit ang plus at minus. Apat na maliliit na gaw
 
 **[Laruin ang Pizzeria](https://davidwisniewski001.github.io/Addition_Math_Games/pizza-shop/)**
 
+**[Panoorin ang video](promo/pizza-shop/tagalog/video.mp4)** · [Mga larawang maibabahagi](promo/README.md#pizza-shop)
+
 1. **Gawin ang pizza.** Basahin ang order, saka pindutin ang tamang kahon ng sahog para maglagay nang paisa-isa, o pindutin ang **Sige!**
 2. **Nagbago ang isip.** Gusto ng suki ng mas marami o mas kaunting sahog. Magdagdag o mag-alis.
 3. **Kuwentahin ang bayad.** Pagsamahin ang dalawang presyo.
@@ -117,6 +121,8 @@ Sa bawat gawain, i-type ang sagot at pindutin ang **Suriin**. Puwedeng manghula 
 Pinapatakbo ng magsasaka ang taniman ng mansanas at ang mga baka, baboy, manok, pato at kabayo. Bawat gawain ay isang problema sa kuwento. Mas mahirap ang larong ito, para sa mga batang marunong nang magdagdag at magbawas ng maliliit na numero.
 
 **[Maglaro ng Patakbuhin ang Bukid](https://davidwisniewski001.github.io/Addition_Math_Games/run-the-farm/)**
+
+**[Panoorin ang video](promo/run-the-farm/tagalog/video.mp4)** · [Mga larawang maibabahagi](promo/README.md#run-the-farm)
 
 - Mga numerong may dalawa, tatlo o apat na digit, at halos laging may regrouping
 - Mga problemang may isa o dalawang hakbang
@@ -149,6 +155,8 @@ Magsisimula ulit ang mga gawain ng araw kapag pinalitan ang laki ng mga numero.
 Pumili ng bansa at ng pera nito, saka umikot sa laruang bayan. Bilangin ang bakanteng upuan para sa drayber, bayaran ang pamasahe, at kuwentahin ang sukli sa bawat hinto. Mas mahirap ang larong ito, para sa mga batang marunong nang magdagdag at magbawas ng maliliit na numero.
 
 **[Maglaro ng Ikot sa Bayan](https://davidwisniewski001.github.io/Addition_Math_Games/around-town/)**
+
+**[Panoorin ang video](promo/around-town/tagalog/video.mp4)** · [Mga larawang maibabahagi](promo/README.md#around-town)
 
 - Sampung bansa na may sariling pera: Pilipinas, Thailand, India, Kenya, Estados Unidos, Mexico, Brazil, United Kingdom, Spain at Japan
 - Mga numerong hanggang 50, 200 o 1,000
