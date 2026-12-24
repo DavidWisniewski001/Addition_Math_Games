@@ -135,6 +135,38 @@ El granjero lleva el huerto, las vacas, los cerdos, las gallinas, los patos y lo
 
 Cambiar el tamaño de los números reinicia las tareas del día.
 
+## Vuelta por la Ciudad
+
+![Una ciudad de juguete con tienda de teles, escuela, granja, mercado y hamburguesería](around-town/preview-es.png)
+
+Elige un país y su dinero y recorre una ciudad de juguete. Cuenta los asientos libres para el conductor, paga el viaje y calcula el cambio en cada parada. Es un juego más difícil, para niños que ya suman y restan números pequeños.
+
+**[Jugar a Vuelta por la Ciudad](https://davidwisniewski001.github.io/Addition_Math_Games/around-town/)**
+
+- Diez países, cada uno con su moneda y sus billetes: Filipinas, Tailandia, India, Kenia, Estados Unidos, México, Brasil, Reino Unido, España y Japón
+- Números hasta 50, 200 o 1000
+- Taxis, tuk-tuks, triciclos, jeepneys y autobuses con asientos para contar
+- Español, inglés, tagalo y portugués de Brasil
+- Se instala y funciona sin internet, con los mismos pasos de arriba
+- Sin cronómetro y sin perder puntos. Los precios son de juego, no reales.
+
+### Da un paseo
+
+1. Elige el idioma, el país, el tamaño de los números y las tareas de hoy. Pulsa **Empezar el paseo**.
+2. Elige a dónde ir. El conductor dice cuántos asientos hay y cuántas personas bajan o suben. Escribe cuántos asientos quedan libres y decide si cabe todo el grupo. El cerdo y la tele también necesitan asiento.
+3. Paga con billetes y monedas, o calcula cuánto queda en la cartera.
+4. Ve a la escuela, compra una tele, compra un cerdo y come hamburguesas, en cualquier orden. Después vuelve a casa y calcula cuánto gastaste.
+5. Después de un error, el juego separa la cuenta en centenas, decenas y unidades en una recta numérica.
+
+Hay cuatro lugares más para ir a pie, una vez por paseo:
+
+- **Mercado:** llena una cesta de fruta que cueste exactamente el dinero que tienes.
+- **Plaza:** vende limonada y da el cambio correcto.
+- **Correos:** encuentra los kilos que faltan y equilibra la balanza.
+- **Abuela:** sube y baja en ascensor hasta su piso.
+
+Un paseo sin terminar queda guardado en el dispositivo. **Imágenes animadas**, en la pantalla de inicio, apaga la animación.
+
 ## Créditos
 
-Las fuentes Andika, Lilita One y Baloo 2 están incluidas en las páginas bajo la SIL Open Font License. Lleva la Granja está dibujado con el kit Anatomy (MIT). Mira [LICENSES.txt](run-the-farm/LICENSES.txt).
+Las fuentes Andika, Lilita One y Baloo 2 están incluidas en las páginas bajo la SIL Open Font License. Lleva la Granja y Vuelta por la Ciudad están dibujados con el kit Anatomy (MIT). Vuelta por la Ciudad también incluye la fuente Overpass (SIL Open Font License). Mira los archivos LICENSES.txt de [Lleva la Granja](run-the-farm/LICENSES.txt) y de [Vuelta por la Ciudad](around-town/LICENSES.txt).

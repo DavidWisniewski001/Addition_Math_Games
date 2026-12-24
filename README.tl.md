@@ -135,6 +135,38 @@ Pinapatakbo ng magsasaka ang taniman ng mansanas at ang mga baka, baboy, manok, 
 
 Magsisimula ulit ang mga gawain ng araw kapag pinalitan ang laki ng mga numero.
 
+## Ikot sa Bayan
+
+![Laruang bayan na may tindahan ng TV, paaralan, babuyan, palengke at burgeran](around-town/preview-tl.png)
+
+Pumili ng bansa at ng pera nito, saka umikot sa laruang bayan. Bilangin ang bakanteng upuan para sa drayber, bayaran ang pamasahe, at kuwentahin ang sukli sa bawat hinto. Mas mahirap ang larong ito, para sa mga batang marunong nang magdagdag at magbawas ng maliliit na numero.
+
+**[Maglaro ng Ikot sa Bayan](https://davidwisniewski001.github.io/Addition_Math_Games/around-town/)**
+
+- Sampung bansa na may sariling pera: Pilipinas, Thailand, India, Kenya, Estados Unidos, Mexico, Brazil, United Kingdom, Spain at Japan
+- Mga numerong hanggang 50, 200 o 1,000
+- Mga taxi, tuk-tuk, tricycle, jeepney at bus na may mga upuang bibilangin
+- Tagalog, Ingles, Portuges ng Brazil at Espanyol
+- Nai-install at gumagana kahit walang internet, gaya ng mga hakbang sa itaas
+- Walang timer at walang nababawas na puntos. Presyong panlaro lang ang mga presyo, hindi totoo.
+
+### Bumiyahe
+
+1. Piliin ang wika, bansa, laki ng mga numero at mga lakad ngayon. Pindutin ang **Simulan ang biyahe**.
+2. Pumili ng pupuntahan. Sasabihin ng drayber kung ilan ang upuan at kung ilan ang bababa o sasakay. I-type kung ilan ang bakante, saka sabihin kung kasya ang lahat. Kailangan din ng upuan ng baboy at ng TV.
+3. Magbayad gamit ang pera, o kuwentahin ang matitira sa pitaka.
+4. Pumasok sa paaralan, bumili ng TV, bumili ng baboy at kumain ng burger, kahit ano ang mauna. Pagkatapos ay umuwi at kuwentahin ang nagastos.
+5. Kapag mali ang sagot, hinahati ng laro ang bilang sa daan-daan, sampuan at isahan sa isang number line.
+
+May apat pang lugar na puwedeng lakarin, isang beses sa bawat biyahe:
+
+- **Palengke:** punuin ang basket ng prutas na sakto sa pera mo.
+- **Plasa:** magtinda ng limonada at ibigay ang tamang sukli.
+- **Koreo:** hanapin ang kulang na kilo at pantayin ang timbangan.
+- **Lola:** sumakay sa elevator papunta sa palapag niya.
+
+Nananatili sa device ang biyaheng hindi pa tapos. Sa **Gumagalaw na mga larawan** sa unang pahina, puwedeng patayin ang animation.
+
 ## Mga font
 
-Kasama sa mga pahina ang mga font na Andika, Lilita One at Baloo 2 sa ilalim ng SIL Open Font License. Iginuhit ang Patakbuhin ang Bukid gamit ang Anatomy kit (MIT). Tingnan ang [LICENSES.txt](run-the-farm/LICENSES.txt).
+Kasama sa mga pahina ang mga font na Andika, Lilita One at Baloo 2 sa ilalim ng SIL Open Font License. Iginuhit ang Patakbuhin ang Bukid at ang Ikot sa Bayan gamit ang Anatomy kit (MIT). Kasama rin sa Ikot sa Bayan ang font na Overpass (SIL Open Font License). Tingnan ang mga LICENSES.txt ng [Patakbuhin ang Bukid](run-the-farm/LICENSES.txt) at ng [Ikot sa Bayan](around-town/LICENSES.txt).

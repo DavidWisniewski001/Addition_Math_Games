@@ -135,6 +135,38 @@ A farmer runs an orchard, cows, pigs, chickens, ducks and horses, and every job 
 
 Changing the size of the numbers starts the day's jobs again.
 
+## Around Town
+
+![A toy town with a TV shop, a school, a pig farm, a market and a burger place](around-town/preview.png)
+
+Pick a country and its money, then travel round a toy town. Count the free seats for the driver, pay the fare, and work out the change at every stop. A harder game, for children who already add and subtract small numbers.
+
+**[Play Around Town](https://davidwisniewski001.github.io/Addition_Math_Games/around-town/)**
+
+- Ten countries, each with its own currency, notes and coins: the Philippines, Thailand, India, Kenya, the United States, Mexico, Brazil, the United Kingdom, Spain and Japan
+- Numbers up to 50, 200 or 1,000
+- Taxis, tuk-tuks, tricycles, jeepneys and buses with seats to count
+- English, Tagalog, Brazilian Portuguese and Spanish
+- Installs and works without internet, with the same steps as above
+- No timers and no lost points. Prices are play prices, not real ones.
+
+### Take a trip
+
+1. Choose the language, the country, the size of the numbers and today's errands. Press **Start the trip**.
+2. Pick where to go. The driver says how many seats there are and how many people get off or on. Type how many seats are free, then decide whether your whole group fits. A pig and a TV need a seat too.
+3. Pay with notes and coins, or work out what is left in the wallet.
+4. Go to school, buy a TV, buy a pig and eat burgers, in any order. Then go home and work out what you spent.
+5. After a wrong answer, the game breaks the sum into hundreds, tens and ones on a number line.
+
+There are four more places to walk to, once each per trip:
+
+- **Market:** fill a basket with fruit that costs exactly the money you have.
+- **Square:** sell lemonade and give the right change.
+- **Post office:** find the missing kilos and balance the scale.
+- **Grandma:** ride the lift up and down to her floor.
+
+An unfinished trip is kept on the device. **Moving pictures** on the start screen turns the animation off.
+
 ## Credits
 
-The Andika, Lilita One and Baloo 2 fonts are embedded in the pages under the SIL Open Font License. Run the Farm is drawn with the Anatomy kit (MIT). See [LICENSES.txt](run-the-farm/LICENSES.txt).
+The Andika, Lilita One and Baloo 2 fonts are embedded in the pages under the SIL Open Font License. Run the Farm and Around Town are drawn with the Anatomy kit (MIT). Around Town also embeds the Overpass font (SIL Open Font License). See the LICENSES.txt files for [Run the Farm](run-the-farm/LICENSES.txt) and [Around Town](around-town/LICENSES.txt).

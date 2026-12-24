@@ -2,7 +2,7 @@
 
 Free to share. Post them, print them, or send them to a family or a teacher.
 
-- **Videos** are square, about 20 to 30 seconds, and show real play with the game's own sounds.
+- **Videos** are square, about 20 to 35 seconds, and show real play with the game's own sounds.
 - **Square pictures** (1080 × 1080) suit Facebook and Instagram posts.
 - **Phone stories** (1080 × 1920) suit Facebook and Instagram stories.
 - **Wide banners** (1200 × 630) suit links and page headers.
@@ -31,5 +31,18 @@ To save one, open it and press the download button.
 | [Making change](pizza-shop/english/square-making-change.jpg) | [Making change](pizza-shop/tagalog/square-making-change.jpg) | [Making change](pizza-shop/portuguese/square-making-change.jpg) | [Making change](pizza-shop/spanish/square-making-change.jpg) |
 | [Phone story](pizza-shop/english/phone-story.jpg) | [Phone story](pizza-shop/tagalog/phone-story.jpg) | [Phone story](pizza-shop/portuguese/phone-story.jpg) | [Phone story](pizza-shop/spanish/phone-story.jpg) |
 | [Wide banner](pizza-shop/english/wide-banner.jpg) | [Wide banner](pizza-shop/tagalog/wide-banner.jpg) | [Wide banner](pizza-shop/portuguese/wide-banner.jpg) | [Wide banner](pizza-shop/spanish/wide-banner.jpg) |
+
+## Around Town
+
+| English | Tagalog | Português | Español |
+| --- | --- | --- | --- |
+| [![Around Town: English](around-town/english/square-town.jpg)](around-town/english/video.mp4) | [![Ikot sa Bayan: Tagalog](around-town/tagalog/square-town.jpg)](around-town/tagalog/video.mp4) | [![Volta na Cidade: Português](around-town/portuguese/square-town.jpg)](around-town/portuguese/video.mp4) | [![Vuelta por la Ciudad: Español](around-town/spanish/square-town.jpg)](around-town/spanish/video.mp4) |
+| **[Video](around-town/english/video.mp4)** | **[Video](around-town/tagalog/video.mp4)** | **[Video](around-town/portuguese/video.mp4)** | **[Video](around-town/spanish/video.mp4)** |
+| [Adding](around-town/english/square-adding.jpg) | [Adding](around-town/tagalog/square-adding.jpg) | [Adding](around-town/portuguese/square-adding.jpg) | [Adding](around-town/spanish/square-adding.jpg) |
+| [Subtracting](around-town/english/square-subtracting.jpg) | [Subtracting](around-town/tagalog/square-subtracting.jpg) | [Subtracting](around-town/portuguese/square-subtracting.jpg) | [Subtracting](around-town/spanish/square-subtracting.jpg) |
+| [Tuk-tuk](around-town/english/square-tuk-tuk.jpg) | [Tuk-tuk](around-town/tagalog/square-tuk-tuk.jpg) | [Tuk-tuk](around-town/portuguese/square-tuk-tuk.jpg) | [Tuk-tuk](around-town/spanish/square-tuk-tuk.jpg) |
+| [The town](around-town/english/square-town.jpg) | [The town](around-town/tagalog/square-town.jpg) | [The town](around-town/portuguese/square-town.jpg) | [The town](around-town/spanish/square-town.jpg) |
+| [Phone story](around-town/english/phone-story.jpg) | [Phone story](around-town/tagalog/phone-story.jpg) | [Phone story](around-town/portuguese/phone-story.jpg) | [Phone story](around-town/spanish/phone-story.jpg) |
+| [Wide banner](around-town/english/wide-banner.jpg) | [Wide banner](around-town/tagalog/wide-banner.jpg) | [Wide banner](around-town/portuguese/wide-banner.jpg) | [Wide banner](around-town/spanish/wide-banner.jpg) |
 
 [Back to the games](../README.md)

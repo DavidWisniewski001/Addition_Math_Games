@@ -135,6 +135,38 @@ O fazendeiro cuida do pomar, das vacas, dos porcos, das galinhas, dos patos e do
 
 Mudar o tamanho dos números recomeça as tarefas do dia.
 
+## Volta na Cidade
+
+![Uma cidade de brinquedo com loja de TV, escola, fazenda, feira e lanchonete](around-town/preview-pt-BR.png)
+
+Escolha um país e o dinheiro dele e passeie por uma cidade de brinquedo. Conte os assentos livres para o motorista, pague a viagem e calcule o troco em cada parada. É um jogo mais difícil, para crianças que já somam e subtraem números pequenos.
+
+**[Jogar Volta na Cidade](https://davidwisniewski001.github.io/Addition_Math_Games/around-town/)**
+
+- Dez países, cada um com sua moeda, suas notas e suas moedas: Filipinas, Tailândia, Índia, Quênia, Estados Unidos, México, Brasil, Reino Unido, Espanha e Japão
+- Números até 50, 200 ou 1.000
+- Táxis, tuk-tuks, triciclos, jeepneys e ônibus com assentos para contar
+- Português do Brasil, inglês, tagalo e espanhol
+- Pode ser instalado e funciona sem internet, com os mesmos passos acima
+- Sem cronômetro e sem perder pontos. Os preços são de brincadeira, não reais.
+
+### Faça um passeio
+
+1. Escolha o idioma, o país, o tamanho dos números e as tarefas de hoje. Aperte **Começar o passeio**.
+2. Escolha aonde ir. O motorista diz quantos assentos há e quantas pessoas descem ou sobem. Digite quantos assentos ficam livres e decida se cabe o grupo todo. O porco e a TV também precisam de assento.
+3. Pague com notas e moedas, ou calcule quanto sobra na carteira.
+4. Vá à escola, compre uma TV, compre um porco e coma hambúrguer, em qualquer ordem. Depois volte para casa e calcule quanto gastou.
+5. Depois de um erro, o jogo separa a conta em centenas, dezenas e unidades em uma reta numérica.
+
+Há mais quatro lugares para ir a pé, uma vez por passeio:
+
+- **Feira:** encha uma cesta de frutas que custe exatamente o dinheiro que você tem.
+- **Praça:** venda limonada e dê o troco certo.
+- **Correio:** descubra os quilos que faltam e equilibre a balança.
+- **Vovó:** suba e desça de elevador até o andar dela.
+
+Um passeio não terminado fica guardado no aparelho. **Imagens animadas**, na tela inicial, desliga a animação.
+
 ## Créditos
 
-As fontes Andika, Lilita One e Baloo 2 estão incluídas nas páginas sob a SIL Open Font License. Cuide da Fazenda foi desenhado com o kit Anatomy (MIT). Veja [LICENSES.txt](run-the-farm/LICENSES.txt).
+As fontes Andika, Lilita One e Baloo 2 estão incluídas nas páginas sob a SIL Open Font License. Cuide da Fazenda e Volta na Cidade foram desenhados com o kit Anatomy (MIT). Volta na Cidade também inclui a fonte Overpass (SIL Open Font License). Veja os arquivos LICENSES.txt de [Cuide da Fazenda](run-the-farm/LICENSES.txt) e de [Volta na Cidade](around-town/LICENSES.txt).
