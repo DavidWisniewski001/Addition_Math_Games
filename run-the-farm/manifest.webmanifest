@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Run the Farm",
   "short_name": "Run the Farm",
-  "description": "Run a toy farm with two-step addition and subtraction. In English, Tagalog, Portuguese and Spanish.",
+  "description": "Run a toy farm with two-step addition and subtraction, and tell the time. In English, Tagalog, Portuguese and Spanish.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
