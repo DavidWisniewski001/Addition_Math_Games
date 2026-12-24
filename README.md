@@ -74,6 +74,8 @@ The game updates itself when the device is online again. On a computer, you can 
 
 ![A toy rocket on its launch pad](blast-off/preview.png)
 
+**[Watch the 45-second video](blast-off/promo/video-landscape-en.mp4)** · [Videos and pictures to share](blast-off/promo/README.md)
+
 A timed rocket game. Count down to zero to launch, then count, add and subtract planets, asteroids and black holes in space.
 
 **[Play Blast off!](https://davidwisniewski001.github.io/Addition_Math_Games/blast-off/)**

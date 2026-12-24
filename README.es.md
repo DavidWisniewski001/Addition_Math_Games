@@ -74,6 +74,8 @@ El juego se actualiza solo cuando el dispositivo vuelve a tener internet. En una
 
 ![Un cohete de juguete en su plataforma](blast-off/preview-es.png)
 
+**[Mira el video de 45 segundos](blast-off/promo/video-landscape-es.mp4)** · [Videos e imágenes para compartir](blast-off/promo/README.md)
+
 Un juego de cohetes con tiempo. Cuenta hacia atrás hasta cero para despegar y luego cuenta, suma y resta planetas, asteroides y agujeros negros en el espacio.
 
 **[Jugar ¡Despegue!](https://davidwisniewski001.github.io/Addition_Math_Games/blast-off/)**

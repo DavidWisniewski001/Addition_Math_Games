@@ -74,6 +74,8 @@ Kusang nag-a-update ang laro kapag may internet ulit ang device. Sa computer, pu
 
 ![Laruang rocket sa lunsaran](blast-off/preview-tl.png)
 
+**[Panoorin ang 45-segundong video](blast-off/promo/video-landscape-tl.mp4)** · [Mga video at larawang maibabahagi](blast-off/promo/README.md)
+
 Larong rocket na may orasan. Magbilang pababa hanggang sero para lumipad, saka magbilang, magdagdag at magbawas ng mga planeta, asteroid at black hole sa kalawakan.
 
 **[Laruin ang Lipad, rocket!](https://davidwisniewski001.github.io/Addition_Math_Games/blast-off/)**
