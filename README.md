@@ -68,6 +68,23 @@ The game updates itself when the device is online again. On a computer, you can 
 - **Voice** reads aloud only if the device has a voice for that language. Many devices have no Tagalog voice, so read the sentences together.
 - Prizes and progress are saved only in the browser on that device.
 
+## Blast off!
+
+![A toy rocket on its launch pad](blast-off/preview.png)
+
+A timed rocket game. Count down to zero to launch, then count, add and subtract planets, asteroids and black holes in space.
+
+**[Play Blast off!](https://davidwisniewski001.github.io/Addition_Math_Games/blast-off/)**
+
+1. Choose the biggest number: 5, 10 or 20.
+2. Press the numbers in order down to zero. Each one has a burning fuse. If the fuse runs out or the number is wrong, the rocket explodes and the pilot floats down by parachute.
+3. In space, finish six missions before the fuel runs out: two to count, two to add and two to subtract. A right first answer wins a star.
+4. Land on a new planet, see your flight time and best time, and win a new rocket colour.
+
+- Every flight has new, randomly drawn problems. The game remembers what it has asked on that device and repeats a problem only after the whole list for that level has been used.
+- **Timer** switches between slow and fast.
+- It installs and works without internet in the same way as the game above.
+
 ## Run the Farm
 
 ![An apple orchard with a basket of apples at the end of each row](run-the-farm/preview.png)

@@ -68,6 +68,23 @@ O jogo se atualiza sozinho quando o aparelho volta a ter internet. No computador
 - A **Voz** só lê em voz alta se o aparelho tiver uma voz para o idioma escolhido.
 - Os prêmios e o progresso ficam salvos só no navegador desse aparelho.
 
+## Decolar!
+
+![Um foguete de brinquedo na base de lançamento](blast-off/preview-pt-BR.png)
+
+Um jogo de foguete com tempo. Conte para trás até zero para decolar e depois conte, some e subtraia planetas, asteroides e buracos negros no espaço.
+
+**[Jogar Decolar!](https://davidwisniewski001.github.io/Addition_Math_Games/blast-off/)**
+
+1. Escolha o maior número: 5, 10 ou 20.
+2. Aperte os números na ordem até zero. Cada um tem um pavio aceso. Se o pavio acabar ou o número estiver errado, o foguete explode e o piloto desce de paraquedas.
+3. No espaço, termine seis missões antes que o combustível acabe: duas de contar, duas de somar e duas de subtrair. Acertar de primeira vale uma estrela.
+4. Pouse em um planeta novo, veja o tempo de voo e o melhor tempo, e ganhe uma cor nova para o foguete.
+
+- Cada voo tem contas novas, sorteadas ao acaso. O jogo lembra o que já perguntou naquele aparelho e só repete uma conta depois de usar toda a lista daquele nível.
+- **Tempo** alterna entre devagar e rápido.
+- Pode ser instalado e funciona sem internet do mesmo jeito que o jogo acima.
+
 ## Cuide da Fazenda
 
 ![Um pomar de macieiras com uma cesta no fim de cada fileira](run-the-farm/preview-pt-BR.png)
