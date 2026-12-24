@@ -68,6 +68,33 @@ The game updates itself when the device is online again. On a computer, you can 
 - **Voice** reads aloud only if the device has a voice for that language. Many devices have no Tagalog voice, so read the sentences together.
 - Prizes and progress are saved only in the browser on that device.
 
+## Run the Farm
+
+![An apple orchard with a basket of apples at the end of each row](run-the-farm/preview.png)
+
+A farmer runs an orchard, cows, pigs, chickens, ducks and horses, and every job is a word problem. This is the harder game, for children who already add and subtract small numbers.
+
+**[Play Run the Farm](https://davidwisniewski001.github.io/Addition_Math_Games/run-the-farm/)**
+
+- Two-digit, three-digit or four-digit numbers, almost always with carrying or borrowing
+- One-step and two-step problems
+- An orchard scene where the apples drop into baskets and a right answer fills the cart
+- Hints in three stages: a drawing, the start of the working, then all of it
+- English, Tagalog, Brazilian Portuguese and Spanish
+- Installs and works without internet, with the same steps as above
+- No timers and no lost points
+
+### Play a day
+
+1. Choose the size of the **Numbers** at the top of the page.
+2. Pick a job by tapping the farm or its button. Read the story, type the answer and press **Check**.
+3. If the answer is not right, the game says what to look at. The button under the number pad shows a hint.
+4. The loading dock packs each answer into thousands, hundreds, tens and ones.
+5. When all six jobs are done, go to the **Market**. Add up what you earned, choose up to three animals or trees, and work out the coins you have left.
+6. Fill the farm. A right first answer without hints wins a ribbon.
+
+Changing the size of the numbers starts the day's jobs again.
+
 ## Credits
 
-The Andika and Lilita One fonts are embedded in the page under the SIL Open Font License.
+The Andika, Lilita One and Baloo 2 fonts are embedded in the pages under the SIL Open Font License. Run the Farm is drawn with the Anatomy kit (MIT). See [LICENSES.txt](run-the-farm/LICENSES.txt).

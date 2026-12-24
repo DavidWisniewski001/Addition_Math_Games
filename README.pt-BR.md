@@ -68,6 +68,33 @@ O jogo se atualiza sozinho quando o aparelho volta a ter internet. No computador
 - A **Voz** só lê em voz alta se o aparelho tiver uma voz para o idioma escolhido.
 - Os prêmios e o progresso ficam salvos só no navegador desse aparelho.
 
+## Cuide da Fazenda
+
+![Um pomar de macieiras com uma cesta no fim de cada fileira](run-the-farm/preview-pt-BR.png)
+
+O fazendeiro cuida do pomar, das vacas, dos porcos, das galinhas, dos patos e dos cavalos, e cada tarefa é um problema com história. É o jogo mais difícil, para crianças que já somam e subtraem números pequenos.
+
+**[Jogar Cuide da Fazenda](https://davidwisniewski001.github.io/Addition_Math_Games/run-the-farm/)**
+
+- Números de dois, três ou quatro algarismos, quase sempre com reagrupamento
+- Problemas de um e de dois passos
+- Uma cena no pomar em que as maçãs caem nas cestas e a resposta certa enche a carroça
+- Ajuda em três etapas: um desenho, o começo da conta e a conta toda
+- Português do Brasil, inglês, tagalo e espanhol
+- Pode ser instalado e funciona sem internet, com os mesmos passos acima
+- Sem cronômetro e sem perder pontos
+
+### Jogue um dia
+
+1. Escolha o tamanho dos **Números** no alto da página.
+2. Escolha uma tarefa na fazenda ou nos botões. Leia a história, digite a resposta e aperte **Conferir**.
+3. Se a resposta não estiver certa, o jogo diz o que olhar. O botão embaixo dos números mostra uma ajuda.
+4. A doca separa cada resposta em milhares, centenas, dezenas e unidades.
+5. Quando as seis tarefas estiverem prontas, vá ao **Mercado**. Some o que ganhou, escolha até três animais ou árvores e calcule as moedas que sobram.
+6. Encha a fazenda. Acertar na primeira vez, sem ajuda, dá uma fita.
+
+Mudar o tamanho dos números recomeça as tarefas do dia.
+
 ## Créditos
 
-As fontes Andika e Lilita One estão incluídas na página sob a SIL Open Font License.
+As fontes Andika, Lilita One e Baloo 2 estão incluídas nas páginas sob a SIL Open Font License. Cuide da Fazenda foi desenhado com o kit Anatomy (MIT). Veja [LICENSES.txt](run-the-farm/LICENSES.txt).
