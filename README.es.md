@@ -156,7 +156,7 @@ Elige un país y su dinero y recorre una ciudad de juguete. Cuenta los asientos 
 
 1. Elige el idioma, el país, el tamaño de los números y las tareas de hoy. Pulsa **Empezar el paseo**.
 2. Elige a dónde ir. El conductor dice cuántos asientos hay y cuántas personas bajan o suben. Escribe cuántos asientos quedan libres y decide si cabe todo el grupo. El cerdo y la tele también necesitan asiento.
-3. Paga con billetes y monedas, o calcula cuánto queda en la cartera.
+3. Paga con los billetes y monedas de la cartera y calcula el cambio. **Cómo dar el cambio** enseña a contar desde el precio. A veces calculas cuánto queda en la cartera.
 4. Ve a la escuela, compra una tele, compra un cerdo y come hamburguesas, en cualquier orden. Después vuelve a casa y calcula cuánto gastaste.
 5. Después de un error, el juego separa la cuenta en centenas, decenas y unidades en una recta numérica.
 

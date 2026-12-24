@@ -156,7 +156,7 @@ Escolha um país e o dinheiro dele e passeie por uma cidade de brinquedo. Conte 
 
 1. Escolha o idioma, o país, o tamanho dos números e as tarefas de hoje. Aperte **Começar o passeio**.
 2. Escolha aonde ir. O motorista diz quantos assentos há e quantas pessoas descem ou sobem. Digite quantos assentos ficam livres e decida se cabe o grupo todo. O porco e a TV também precisam de assento.
-3. Pague com notas e moedas, ou calcule quanto sobra na carteira.
+3. Pague com as notas e moedas da carteira e calcule o troco. **Como dar o troco** mostra como contar a partir do preço. Às vezes, você calcula quanto sobra na carteira.
 4. Vá à escola, compre uma TV, compre um porco e coma hambúrguer, em qualquer ordem. Depois volte para casa e calcule quanto gastou.
 5. Depois de um erro, o jogo separa a conta em centenas, dezenas e unidades em uma reta numérica.
 

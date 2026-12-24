@@ -156,7 +156,7 @@ Pumili ng bansa at ng pera nito, saka umikot sa laruang bayan. Bilangin ang baka
 
 1. Piliin ang wika, bansa, laki ng mga numero at mga lakad ngayon. Pindutin ang **Simulan ang biyahe**.
 2. Pumili ng pupuntahan. Sasabihin ng drayber kung ilan ang upuan at kung ilan ang bababa o sasakay. I-type kung ilan ang bakante, saka sabihin kung kasya ang lahat. Kailangan din ng upuan ng baboy at ng TV.
-3. Magbayad gamit ang pera, o kuwentahin ang matitira sa pitaka.
+3. Magbayad gamit ang perang nasa pitaka, saka kuwentahin ang sukli. Ipinapakita ng **Paano magsukli** kung paano magbilang mula sa presyo. Minsan, ang matitira sa pitaka ang kukuwentahin.
 4. Pumasok sa paaralan, bumili ng TV, bumili ng baboy at kumain ng burger, kahit ano ang mauna. Pagkatapos ay umuwi at kuwentahin ang nagastos.
 5. Kapag mali ang sagot, hinahati ng laro ang bilang sa daan-daan, sampuan at isahan sa isang number line.
 

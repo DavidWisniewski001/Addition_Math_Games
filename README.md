@@ -156,7 +156,7 @@ Pick a country and its money, then travel round a toy town. Count the free seats
 
 1. Choose the language, the country, the size of the numbers and today's errands. Press **Start the trip**.
 2. Pick where to go. The driver says how many seats there are and how many people get off or on. Type how many seats are free, then decide whether your whole group fits. A pig and a TV need a seat too.
-3. Pay with notes and coins, or work out what is left in the wallet.
+3. Pay with the notes and coins in the wallet, then work out the change. **How to give change** shows how to count up from the price. Sometimes you work out what is left in the wallet instead.
 4. Go to school, buy a TV, buy a pig and eat burgers, in any order. Then go home and work out what you spent.
 5. After a wrong answer, the game breaks the sum into hundreds, tens and ones on a number line.
 
