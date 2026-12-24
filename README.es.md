@@ -68,6 +68,23 @@ El juego se actualiza solo cuando el dispositivo vuelve a tener internet. En una
 - La **Voz** solo lee en voz alta si el dispositivo tiene una voz para el idioma elegido.
 - Los premios y el progreso se guardan solo en el navegador de ese dispositivo.
 
+## ¡Despegue!
+
+![Un cohete de juguete en su plataforma](blast-off/preview-es.png)
+
+Un juego de cohetes con tiempo. Cuenta hacia atrás hasta cero para despegar y luego cuenta, suma y resta planetas, asteroides y agujeros negros en el espacio.
+
+**[Jugar ¡Despegue!](https://davidwisniewski001.github.io/Addition_Math_Games/blast-off/)**
+
+1. Elige el número más grande: 5, 10 o 20.
+2. Toca los números en orden hasta cero. Cada uno tiene una mecha encendida. Si la mecha se acaba o el número es equivocado, el cohete explota y el piloto baja en paracaídas.
+3. En el espacio, termina seis misiones antes de que se acabe el combustible: dos de contar, dos de sumar y dos de restar. Acertar a la primera gana una estrella.
+4. Aterriza en un planeta nuevo, mira tu tiempo de vuelo y tu mejor tiempo, y gana un color nuevo para el cohete.
+
+- Cada vuelo trae problemas nuevos, elegidos al azar. El juego recuerda lo que ya preguntó en ese dispositivo y solo repite un problema después de usar toda la lista de ese nivel.
+- **Tiempo** cambia entre lento y rápido.
+- Se instala y funciona sin internet igual que el juego de arriba.
+
 ## Créditos
 
 Las fuentes Andika y Lilita One están incluidas en la página bajo la SIL Open Font License.
