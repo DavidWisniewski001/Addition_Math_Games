@@ -4,6 +4,8 @@
 
 Juegos para el navegador que ayudan a los niños a aprender a sumar y restar.
 
+**[Imágenes y videos para compartir](promo/README.md)**
+
 ## Sube y baja
 
 ![Un jeepney de juguete con niños subiendo](hop-on-hop-off/preview-es.png)

@@ -4,6 +4,8 @@
 
 Jogos para o navegador que ajudam crianças a aprender a somar e subtrair.
 
+**[Imagens e vídeos para compartilhar](promo/README.md)**
+
 ## Sobe e desce
 
 ![Um jeepney de brinquedo com crianças subindo](hop-on-hop-off/preview-pt-BR.png)

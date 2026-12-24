@@ -4,6 +4,8 @@
 
 Browser games that help children learn to add and subtract.
 
+**[Pictures and videos to share](promo/README.md)**
+
 ## Hop on, hop off
 
 ![A toy jeepney with children hopping on](hop-on-hop-off/preview.png)

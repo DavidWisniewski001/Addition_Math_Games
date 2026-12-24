@@ -4,6 +4,8 @@
 
 Mga laro sa web browser na tumutulong sa mga bata na matutong magdagdag at magbawas.
 
+**[Mga larawan at video na puwedeng ibahagi](promo/README.md)**
+
 ## Sakay, baba
 
 ![Laruang dyip na may mga batang bumababa](hop-on-hop-off/preview-tl.png)
